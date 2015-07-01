@@ -1,1 +1,1 @@
-Welcome to the inventariobi wiki!
+Bienvenido al #inventariobi# wiki!
